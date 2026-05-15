@@ -1,0 +1,33 @@
+# Environment
+.env
+.env.local
+
+# Maven build output
+target/
+*.jar
+*.war
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-data/
+
+# Node.js (if any)
+node_modules/
+
+# Python (if any)
+__pycache__/
+*.pyc
