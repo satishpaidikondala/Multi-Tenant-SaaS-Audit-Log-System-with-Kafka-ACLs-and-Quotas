@@ -31,3 +31,5 @@ node_modules/
 # Python (if any)
 __pycache__/
 *.pyc
+test_apis.ps1
+
