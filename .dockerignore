@@ -1,0 +1,14 @@
+.git/
+.gitignore
+.dockerignore
+*.md
+.env
+.env.example
+target/
+*.jar
+docker-data/
+.gitkeep
+**/__pycache__/
+**/*.pyc
+.DS_Store
+Thumbs.db
